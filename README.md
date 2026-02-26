@@ -1,1 +1,2 @@
 # morerich
+daily blog
